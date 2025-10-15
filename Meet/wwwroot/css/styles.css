@@ -1,0 +1,210 @@
+﻿.sidebar {
+    width: 280px;
+    background-color: #ffffff;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.05);
+    flex-shrink: 0;
+    overflow-y: auto;
+}
+
+.sidebar-wrapper {
+    padding-top: 8px; /* Khoảng cách từ trên xuống */
+}
+
+/* --- 1. Header Styles --- */
+.sidebar-header-new {
+    display: flex;
+    align-items: center;
+    padding: 8px 16px;
+    margin-bottom: 8px;
+}
+
+.menu-toggle {
+    background: none;
+    border: none;
+    padding: 8px;
+    margin-right: 16px;
+    cursor: pointer;
+    border-radius: 50%;
+    /* Thêm hover effect: */
+    transition: background-color 0.2s;
+}
+
+    .menu-toggle:hover {
+        background-color: #f0f0f0;
+    }
+
+.app-title-container {
+    display: flex;
+    align-items: center;
+}
+
+.app-user-icon {
+    font-size: 1.5rem;
+    color: #34a853;
+    margin-right: 4px;
+}
+
+.app-title {
+    font-size: 1.5rem;
+    font-weight: 500;
+    color: #5f6368;
+}
+
+
+.sidebar-nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.nav-item {
+    margin: 0 12px 4px 12px;
+}
+
+    .nav-item a {
+        display: flex;
+        align-items: center;
+        padding: 10px 16px;
+        text-decoration: none;
+        color: #3c4043;
+        border-radius: 25px;
+        transition: background-color 0.3s;
+        font-weight: 500;
+    }
+
+        .nav-item a:hover {
+            background-color: #f0f0f0;
+        }
+
+    .nav-item i {
+        margin-right: 16px;
+        color: #5f6368;
+        font-size: 1.25rem;
+    }
+
+
+    .nav-item.active-link {
+        margin: 0 12px 4px 12px;
+    }
+
+        .nav-item.active-link a {
+            background-color: #e8f0fe;
+            color: #1a73e8;
+            border-radius: 25px;
+        }
+
+        .nav-item.active-link i {
+            color: #1a73e8;
+        }
+
+/* --- Section Header (Đã đăng ký) --- */
+.nav-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 28px;
+    color: #5f6368;
+    font-size: 0.85rem;
+    font-weight: 500;
+    margin-top: 8px;
+    margin-bottom: 4px;
+}
+
+.icon-arrow-up {
+    /* Tạo mũi tên giả */
+    font-style: normal;
+}
+
+/* --- Class Links (Danh sách lớp học) --- */
+.nav-item.class-link {
+    margin: 0 12px 4px 12px;
+}
+
+    .nav-item.class-link a {
+        padding: 8px 16px 8px 16px;
+    }
+
+.class-avatar {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 0.8rem;
+    font-weight: bold;
+    flex-shrink: 0;
+    margin-right: 16px;
+}
+
+.avatar-green-bg {
+    background-color: #34a853;
+}
+
+.avatar-red-bg {
+    background-color: #ea4335;
+}
+
+.avatar-pink-bg {
+    background-color: #f472b6;
+}
+
+.class-name {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.divider {
+    height: 1px;
+    background-color: #dadce0;
+    margin: 8px 24px;
+}
+
+.app-container {
+    display: flex;
+    height: 100vh;
+    background-color: #f9fafb; /* màu nền nhẹ cho phần content */
+}
+
+/* Sidebar giữ nguyên 280px bạn đã có */
+.sidebar {
+    width: 280px;
+    flex-shrink: 0;
+    background-color: #ffffff;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.05);
+    overflow-y: auto;
+}
+
+/* Phần nội dung chính (RenderBody) */
+.main-content {
+    flex-grow: 1; /* Chiếm hết không gian còn lại */
+    padding: 20px 30px;
+    overflow-y: auto;
+    background-color: #fff;
+    border-radius: 12px;
+    margin: 20px;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.05);
+}
+
+/* Căn footer theo phần nội dung */
+footer.footer {
+    margin-left: 280px; /* bằng chiều rộng sidebar */
+}
+
+/* Đáp ứng trên màn hình nhỏ (mobile) */
+@media (max-width: 768px) {
+    .app-container {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        box-shadow: none;
+    }
+
+    footer.footer {
+        margin-left: 0;
+    }
+}

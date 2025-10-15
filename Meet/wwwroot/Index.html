@@ -1,0 +1,293 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lớp học của tôi - Meet Playform</title>
+
+    <link rel="stylesheet" href="/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="/css/site.css" />
+    <link rel="stylesheet" href="/css/styles.css" />
+    <style>
+        /* CSS Riêng của trang (đã chuyển từ @section Styles) */
+        .class-card {
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+            .class-card:hover {
+                background-color: #f8f9fa;
+                transform: scale(1.03);
+            }
+    </style>
+</head>
+<body>
+
+    <div class="app-container">
+
+        <aside class="sidebar">
+            <div class="sidebar-wrapper">
+
+                <div class="sidebar-header-new">
+                    <button class="menu-toggle">
+                        <svg viewBox="0 0 24 24" fill="currentColor" width="24" height="24"><path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"></path></svg>
+                    </button>
+                    <div class="app-title-container">
+                        <span class="app-user-icon">👤</span>
+                        <span class="app-title">Lớp học</span>
+                    </div>
+                </div>
+
+                <nav class="sidebar-nav">
+                    <ul>
+                        <li class="nav-item active-link">
+                            <a href="dashboard.html">
+                                <i class="icon-home">🏠</i> Màn hình chính
+                            </a>
+                        </li>
+                        <li class="nav-item"><a href="#"><i class="icon-calendar">📅</i> Lịch</a></li>
+                        <li class="nav-section"><span class="section-title">Đã đăng ký</span><i class="icon-arrow-up"></i></li>
+                        <li class="nav-item sub-item"><a href="#"><i class="icon-todo">📋</i> Việc cần làm</a></li>
+
+                        <div id="sidebar-classes-list">
+                        <li class="nav-item class-link loading-placeholder"><a href="#">Đang tải lớp...</a></li>
+            </div>
+
+            <div class="divider"></div>
+            <li class="nav-item"><a href="#"><i class="icon-archive">⬇️</i> Lớp học đã lưu trữ</a></li>
+            <li class="nav-item"><a href="#"><i class="icon-settings">⚙️</i> Cài đặt</a></li>
+            <li class="nav-item"><a href="#" id="logoutBtn"><i class="icon-settings">🚪</i> Đăng xuất</a></li>
+            </ul>
+            </nav>
+    </div>
+    </aside>
+
+    <main role="main" class="main-content">
+        <div class="container mt-4">
+
+            <h2 class="mb-4">Lớp học của tôi</h2>
+
+            <div class="mb-4">
+                <button id="showCreateBtn" class="btn btn-primary me-2">
+                    🏫 Tạo lớp học
+                </button>
+                <button id="showJoinBtn" class="btn btn-success">
+                    🎓 Tham gia lớp học
+                </button>
+            </div>
+
+            <div id="createClassContainer" class="card p-3 shadow-sm mb-4" style="display:none;">
+                <h4>Tạo lớp học mới</h4>
+                <form id="createClassForm">
+                    <div id="create-error-message" class="validation-error mb-2"></div>
+
+                    <div class="form-group mb-2">
+                        <label for="className">Tên lớp học</label>
+                        <input type="text" id="className" name="className" class="form-control" required />
+                    </div>
+                    <div class="form-group mb-2">
+                        <label for="subject">Môn học</label>
+                        <input type="text" id="subject" name="subject" class="form-control" />
+                    </div>
+                    <div class="form-group mb-2">
+                        <label for="room">Phòng học</label>
+                        <input type="text" id="room" name="room" class="form-control" />
+                    </div>
+                    <div class="form-group mb-3">
+                        <label for="description">Mô tả</label>
+                        <textarea id="description" name="description" class="form-control"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Tạo lớp</button>
+                    <button type="button" class="btn btn-secondary ms-2" id="cancelCreateBtn">Hủy</button>
+                </form>
+            </div>
+
+            <div id="joinClassContainer" class="card p-3 shadow-sm mb-4" style="display:none;">
+                <h4>Tham gia lớp học</h4>
+                <form id="joinClassForm">
+                    <div id="join-error-message" class="validation-error mb-2"></div>
+                    <div class="form-group mb-3">
+                        <label for="classCodeOrName">Mã lớp</label>
+                        <input type="text" id="classCodeOrName" name="classCode" class="form-control" required />
+                    </div>
+                    <button type="submit" class="btn btn-success">Tham gia</button>
+                    <button type="button" class="btn btn-secondary ms-2" id="cancelJoinBtn">Hủy</button>
+                </form>
+            </div>
+
+            <div id="classListContainer">
+                <hr />
+                <h4 class="mt-4">Các lớp bạn đang tham gia</h4>
+                <div class="row" id="classList">
+                    <p id="loadingMessage">Đang tải danh sách lớp học...</p>
+                </div>
+            </div>
+        </div>
+    </main>
+    </div>
+
+    <footer class="border-top footer text-muted">
+        <div class="container">
+            &copy; 2025 - Meet Platform - <a href="#">Privacy</a>
+        </div>
+    </footer>
+
+    <script src="/lib/jquery/dist/jquery.min.js"></script>
+    <script src="/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="/js/site.js"></script>
+
+    <script>
+        const API_BASE = 'https://localhost:44354/api/';
+
+        function getAuthHeader() {
+            const token = localStorage.getItem('authToken');
+            if (!token) {
+                window.location.href = 'login.html';
+                return null;
+            }
+            return {
+                'Content-Type': 'application/json',
+                'Authorization': `Bearer ${token}`
+            };
+        }
+
+        // --- 1. Load Danh sách Lớp Học --
+        async function loadClasses() {
+            const headers = getAuthHeader();
+            if (!headers) return;
+
+            const listContainer = document.getElementById("classList");
+            listContainer.innerHTML = ''; // Xóa placeholder
+
+            try {
+                const response = await fetch(`${API_BASE}classes/my`, { // Giả sử có endpoint classes/my
+                    method: 'GET',
+                    headers: headers
+                });
+
+                if (response.status === 401) {
+                    // Nếu token hết hạn
+                    window.location.href = 'login.html';
+                    return;
+                }
+
+                const classes = await response.json();
+
+                if (classes && classes.length > 0) {
+                    classes.forEach(cls => {
+                        const cardHtml = `
+                                <div class="col-md-4 mb-3">
+                                    <div class="card p-3 shadow-sm class-card"
+                                         onclick="window.location='/class/details/${cls.classID}'">
+                                        <h5>${cls.className}</h5>
+                                        <p><strong>Môn:</strong> ${cls.subject}</p>
+                                        <p><strong>Mã lớp:</strong> ${cls.classCode}</p>
+                                    </div>
+                                </div>
+                            `;
+                        listContainer.innerHTML += cardHtml;
+                    });
+                } else {
+                    listContainer.innerHTML = '<p class="mt-4 text-muted">Bạn chưa tham gia lớp học nào.</p>';
+                }
+            } catch (error) {
+                listContainer.innerHTML = `<p class="mt-4 text-danger">Lỗi tải dữ liệu: ${error.message}</p>`;
+            }
+        }
+
+        // --- 2. Xử lý Form Tạo Lớp ---
+        document.getElementById("createClassForm").addEventListener("submit", async function (e) {
+            e.preventDefault();
+            const headers = getAuthHeader();
+            if (!headers) return;
+
+            const formData = new FormData(this);
+            const classData = Object.fromEntries(formData.entries());
+
+            const errorDiv = document.getElementById("create-error-message");
+            errorDiv.textContent = '';
+
+            try {
+                const res = await fetch(`${API_BASE}classes`, { // Giả sử endpoint là /api/classes
+                    method: "POST",
+                    headers: headers,
+                    body: JSON.stringify(classData) // Gửi JSON
+                });
+
+                if (res.ok) {
+                    alert("✅ Tạo lớp học thành công!");
+                    document.getElementById("createClassContainer").style.display = "none";
+                    loadClasses(); // Tải lại danh sách
+                } else {
+                    const error = await res.json();
+                    errorDiv.textContent = error.message || "❌ Có lỗi xảy ra khi tạo lớp.";
+                }
+            } catch (error) {
+                errorDiv.textContent = "Lỗi kết nối máy chủ.";
+            }
+        });
+
+        // --- 3. Xử lý Form Tham gia Lớp ---
+        document.getElementById("joinClassForm").addEventListener("submit", async function (e) {
+            e.preventDefault();
+            const headers = getAuthHeader();
+            if (!headers) return;
+
+            const formData = new FormData(this);
+            const joinCode = formData.get('classCode');
+
+            const errorDiv = document.getElementById("join-error-message");
+            errorDiv.textContent = '';
+
+            try {
+                const res = await fetch(`${API_BASE}enrollments/join`, { // Giả sử endpoint là /api/enrollments/join
+                    method: "POST",
+                    headers: headers,
+                    body: JSON.stringify({ classCode: joinCode }) // Gửi mã lớp
+                });
+
+                if (res.ok) {
+                    alert("🎉 Tham gia lớp học thành công!");
+                    document.getElementById("joinClassContainer").style.display = "none";
+                    loadClasses();
+                } else {
+                    const error = await res.json();
+                    errorDiv.textContent = error.message || "⚠️ Không thể tham gia lớp. Mã lớp không đúng.";
+                }
+            } catch (error) {
+                errorDiv.textContent = "Lỗi kết nối máy chủ.";
+            }
+        });
+
+        // --- 4. Xử lý Đăng xuất ---
+        document.getElementById("logoutBtn").addEventListener("click", function (e) {
+            e.preventDefault();
+            localStorage.removeItem('authToken'); // Xóa token
+            localStorage.removeItem('userName');
+            window.location.href = 'login.html'; // Chuyển về trang đăng nhập
+        });
+
+        // --- 5. Logic Ẩn/Hiện Form và Tải Dữ liệu Khi Trang Mở ---
+        document.addEventListener("DOMContentLoaded", function () {
+            const createContainer = document.getElementById("createClassContainer");
+            const joinContainer = document.getElementById("joinClassContainer");
+            document.getElementById("showCreateBtn").addEventListener("click", () => {
+                createContainer.style.display = "block";
+                joinContainer.style.display = "none";
+            });
+            document.getElementById("showJoinBtn").addEventListener("click", () => {
+                joinContainer.style.display = "block";
+                createContainer.style.display = "none";
+            });
+            document.getElementById("cancelCreateBtn").addEventListener("click", () => {
+                createContainer.style.display = "none";
+            });
+            document.getElementById("cancelJoinBtn").addEventListener("click", () => {
+                joinContainer.style.display = "none";
+            });
+
+            loadClasses();
+        });
+    </script>
+</body>
+</html>

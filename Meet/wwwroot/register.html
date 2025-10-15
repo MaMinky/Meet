@@ -1,0 +1,189 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng ký - Meet Playform</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f7f6; /* Màu nền nhẹ */
+            display: flex;
+            justify-content: center;
+            align-items: flex-start; /* Giữ form ở trên cùng */
+            min-height: 100vh;
+            padding-top: 50px;
+        }
+
+        /* Container chính của Form */
+        form {
+            background-color: #ffffff;
+            padding: 30px 40px;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); /* Tạo bóng đổ nhẹ */
+            width: 100%;
+            max-width: 400px; /* Giới hạn chiều rộng tối đa */
+        }
+
+        /* Tiêu đề */
+        h2 {
+            text-align: center;
+            color: #333333;
+            margin-bottom: 25px;
+            font-size: 24px;
+        }
+
+        /* Container cho mỗi trường nhập liệu */
+        form > div {
+            margin-bottom: 18px;
+        }
+
+        /* Nhãn (Labels) */
+        label {
+            display: block; /* Đưa label lên một hàng mới */
+            font-weight: bold;
+            color: #555555;
+            margin-bottom: 6px;
+            font-size: 14px;
+        }
+
+        /* Trường nhập liệu (Inputs) */
+        input[type="text"],
+        input[type="email"],
+        input[type="password"],
+        input[type="tel"] {
+            width: 100%;
+            padding: 10px 20px;
+            border: 1px solid #cccccc;
+            border-radius: 4px;
+            box-sizing: border-box; /* Đảm bảo padding không làm tăng chiều rộng */
+            transition: border-color 0.3s, box-shadow 0.3s;
+            font-size: 16px;
+        }
+
+        /* Hiệu ứng khi focus vào input */
+        input:focus {
+            border-color: #007bff; /* Màu xanh dương chủ đạo */
+            box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.25);
+            outline: none; /* Bỏ viền mặc định của trình duyệt */
+        }
+
+        /* Thông báo lỗi (Validation Spans) */
+        .validation-error { /* Đổi selector để khớp với HTML tĩnh */
+            display: block;
+            color: #dc3545; /* Màu đỏ cho lỗi */
+            font-size: 12px;
+            margin-top: 4px;
+        }
+
+        /* Nút Đăng ký (Submit Button) */
+        button[type="submit"] {
+            width: 100%;
+            padding: 12px;
+            background-color: #28a745; /* Màu xanh lá cây cho nút hành động */
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: bold;
+            margin-top: 10px;
+            transition: background-color 0.3s, box-shadow 0.3s;
+        }
+
+            /* Hiệu ứng khi di chuột qua nút */
+            button[type="submit"]:hover {
+                background-color: #218838; /* Màu xanh đậm hơn khi hover */
+                box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+            }
+    </style>
+</head>
+<body>
+
+    <form id="registerForm">
+        <h2>Đăng ký</h2>
+
+        <div id="api-validation-summary" class="validation-error"></div>
+
+        <div>
+            <label for="email">Email</label>
+            <input id="email" name="Email" type="email" required />
+            <span id="email-error" class="validation-error"></span>
+        </div>
+
+        <div>
+            <label for="fullName">Họ tên</label>
+            <input id="fullName" name="FullName" type="text" required />
+        </div>
+
+        <div>
+            <label for="phoneNumber">Số điện thoại</label>
+            <input id="phoneNumber" name="PhoneNumber" type="tel" />
+        </div>
+
+        <div>
+            <label for="password">Mật khẩu</label>
+            <input id="password" name="Password" type="password" required />
+            <span id="password-error" class="validation-error"></span>
+        </div>
+
+        <button type="submit">Đăng ký</button>
+
+        <div style="text-align: center; margin-top: 15px;">
+            <p style="font-size: 14px; color: #555;">
+                Đã có tài khoản?
+                <a href="login.html" style="color: #007bff; text-decoration: none;">Đăng nhập ngay</a>
+            </p>
+        </div>
+    </form>
+
+    <script>
+    document.getElementById('registerForm').addEventListener('submit', async function(e) {
+        e.preventDefault();
+
+        const API_URL = 'https://localhost:44354/api/AuthApi/register'; // <-- ĐIỀN ĐÚNG URL API CỦA BẠN
+
+        const form = e.target;
+        const validationSummary = document.getElementById('api-validation-summary');
+        validationSummary.textContent = ''; // Xóa lỗi cũ
+
+        // Thu thập dữ liệu form
+        const registerData = {
+            email: form.querySelector('#email').value,
+            fullName: form.querySelector('#fullName').value,
+            phoneNumber: form.querySelector('#phoneNumber').value,
+            password: form.querySelector('#password').value
+        };
+
+        try {
+            const response = await fetch(API_URL, {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json'
+                },
+                body: JSON.stringify(registerData) // Gửi JSON đến API
+            });
+
+            const data = await response.json();
+
+            if (response.ok) {
+                alert('✅ Đăng ký thành công! Bạn sẽ được chuyển hướng đến trang đăng nhập.');
+                window.location.href = 'login.html';
+            } else if (response.status === 409) {
+                validationSummary.textContent = data.message || 'Email đã tồn tại. Vui lòng sử dụng email khác.';
+            } else if (response.status === 400) {
+                const firstError = data.errors ? Object.values(data.errors)[0][0] : data.message;
+                validationSummary.textContent = firstError || 'Thông tin đăng ký không hợp lệ.';
+            } else {
+                validationSummary.textContent = data.message || `Lỗi server không xác định (Mã: ${response.status}).`;
+            }
+
+        } catch (error) {
+            console.error('Lỗi kết nối API:', error);
+            validationSummary.textContent = 'Không thể kết nối đến máy chủ API.';
+        }
+    });
+    </script>
+
+</body>
+</html>

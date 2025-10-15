@@ -1,0 +1,517 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\MSI\\source\\repos\\Meet\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{187F9241-8EB4-41BC-BABB-9E3A7260B063}|Meet\\Meet.csproj|c:\\users\\msi\\source\\repos\\meet\\meet\\controllers\\classapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{187F9241-8EB4-41BC-BABB-9E3A7260B063}|Meet\\Meet.csproj|solutionrelative:meet\\controllers\\classapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{187F9241-8EB4-41BC-BABB-9E3A7260B063}|Meet\\Meet.csproj|c:\\users\\msi\\source\\repos\\meet\\meet\\dtos\\usersimpledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{187F9241-8EB4-41BC-BABB-9E3A7260B063}|Meet\\Meet.csproj|solutionrelative:meet\\dtos\\usersimpledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{187F9241-8EB4-41BC-BABB-9E3A7260B063}|Meet\\Meet.csproj|c:\\users\\msi\\source\\repos\\meet\\meet\\dtos\\userpublicdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{187F9241-8EB4-41BC-BABB-9E3A7260B063}|Meet\\Meet.csproj|solutionrelative:meet\\dtos\\userpublicdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{187F9241-8EB4-41BC-BABB-9E3A7260B063}|Meet\\Meet.csproj|c:\\users\\msi\\source\\repos\\meet\\meet\\dtos\\classdetaildto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{187F9241-8EB4-41BC-BABB-9E3A7260B063}|Meet\\Meet.csproj|solutionrelative:meet\\dtos\\classdetaildto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{187F9241-8EB4-41BC-BABB-9E3A7260B063}|Meet\\Meet.csproj|c:\\users\\msi\\source\\repos\\meet\\meet\\dtos\\classcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{187F9241-8EB4-41BC-BABB-9E3A7260B063}|Meet\\Meet.csproj|solutionrelative:meet\\dtos\\classcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{187F9241-8EB4-41BC-BABB-9E3A7260B063}|Meet\\Meet.csproj|c:\\users\\msi\\source\\repos\\meet\\meet\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{187F9241-8EB4-41BC-BABB-9E3A7260B063}|Meet\\Meet.csproj|solutionrelative:meet\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{187F9241-8EB4-41BC-BABB-9E3A7260B063}|Meet\\Meet.csproj|c:\\users\\msi\\source\\repos\\meet\\meet\\wwwroot\\login.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{187F9241-8EB4-41BC-BABB-9E3A7260B063}|Meet\\Meet.csproj|solutionrelative:meet\\wwwroot\\login.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{187F9241-8EB4-41BC-BABB-9E3A7260B063}|Meet\\Meet.csproj|c:\\users\\msi\\source\\repos\\meet\\meet\\wwwroot\\register.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{187F9241-8EB4-41BC-BABB-9E3A7260B063}|Meet\\Meet.csproj|solutionrelative:meet\\wwwroot\\register.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{187F9241-8EB4-41BC-BABB-9E3A7260B063}|Meet\\Meet.csproj|c:\\users\\msi\\source\\repos\\meet\\meet\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{187F9241-8EB4-41BC-BABB-9E3A7260B063}|Meet\\Meet.csproj|solutionrelative:meet\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{187F9241-8EB4-41BC-BABB-9E3A7260B063}|Meet\\Meet.csproj|c:\\users\\msi\\source\\repos\\meet\\meet\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{187F9241-8EB4-41BC-BABB-9E3A7260B063}|Meet\\Meet.csproj|solutionrelative:meet\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{187F9241-8EB4-41BC-BABB-9E3A7260B063}|Meet\\Meet.csproj|c:\\users\\msi\\source\\repos\\meet\\meet\\wwwroot\\css\\styles.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{187F9241-8EB4-41BC-BABB-9E3A7260B063}|Meet\\Meet.csproj|solutionrelative:meet\\wwwroot\\css\\styles.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{187F9241-8EB4-41BC-BABB-9E3A7260B063}|Meet\\Meet.csproj|c:\\users\\msi\\source\\repos\\meet\\meet\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{187F9241-8EB4-41BC-BABB-9E3A7260B063}|Meet\\Meet.csproj|solutionrelative:meet\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{187F9241-8EB4-41BC-BABB-9E3A7260B063}|Meet\\Meet.csproj|c:\\users\\msi\\source\\repos\\meet\\meet\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{187F9241-8EB4-41BC-BABB-9E3A7260B063}|Meet\\Meet.csproj|solutionrelative:meet\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{187F9241-8EB4-41BC-BABB-9E3A7260B063}|Meet\\Meet.csproj|c:\\users\\msi\\source\\repos\\meet\\meet\\models\\videocall.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{187F9241-8EB4-41BC-BABB-9E3A7260B063}|Meet\\Meet.csproj|solutionrelative:meet\\models\\videocall.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{187F9241-8EB4-41BC-BABB-9E3A7260B063}|Meet\\Meet.csproj|c:\\users\\msi\\source\\repos\\meet\\meet\\meet.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{187F9241-8EB4-41BC-BABB-9E3A7260B063}|Meet\\Meet.csproj|solutionrelative:meet\\meet.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{187F9241-8EB4-41BC-BABB-9E3A7260B063}|Meet\\Meet.csproj|c:\\users\\msi\\source\\repos\\meet\\meet\\controllers\\authapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{187F9241-8EB4-41BC-BABB-9E3A7260B063}|Meet\\Meet.csproj|solutionrelative:meet\\controllers\\authapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{187F9241-8EB4-41BC-BABB-9E3A7260B063}|Meet\\Meet.csproj|c:\\users\\msi\\source\\repos\\meet\\meet\\services\\itokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{187F9241-8EB4-41BC-BABB-9E3A7260B063}|Meet\\Meet.csproj|solutionrelative:meet\\services\\itokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{187F9241-8EB4-41BC-BABB-9E3A7260B063}|Meet\\Meet.csproj|c:\\users\\msi\\source\\repos\\meet\\meet\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{187F9241-8EB4-41BC-BABB-9E3A7260B063}|Meet\\Meet.csproj|solutionrelative:meet\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{187F9241-8EB4-41BC-BABB-9E3A7260B063}|Meet\\Meet.csproj|c:\\users\\msi\\source\\repos\\meet\\meet\\dtos\\authresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{187F9241-8EB4-41BC-BABB-9E3A7260B063}|Meet\\Meet.csproj|solutionrelative:meet\\dtos\\authresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{187F9241-8EB4-41BC-BABB-9E3A7260B063}|Meet\\Meet.csproj|c:\\users\\msi\\source\\repos\\meet\\meet\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{187F9241-8EB4-41BC-BABB-9E3A7260B063}|Meet\\Meet.csproj|solutionrelative:meet\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{187F9241-8EB4-41BC-BABB-9E3A7260B063}|Meet\\Meet.csproj|c:\\users\\msi\\source\\repos\\meet\\meet\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{187F9241-8EB4-41BC-BABB-9E3A7260B063}|Meet\\Meet.csproj|solutionrelative:meet\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{187F9241-8EB4-41BC-BABB-9E3A7260B063}|Meet\\Meet.csproj|c:\\users\\msi\\source\\repos\\meet\\meet\\dtos\\userlogindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{187F9241-8EB4-41BC-BABB-9E3A7260B063}|Meet\\Meet.csproj|solutionrelative:meet\\dtos\\userlogindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{187F9241-8EB4-41BC-BABB-9E3A7260B063}|Meet\\Meet.csproj|c:\\users\\msi\\source\\repos\\meet\\meet\\data\\meetdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{187F9241-8EB4-41BC-BABB-9E3A7260B063}|Meet\\Meet.csproj|solutionrelative:meet\\data\\meetdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{187F9241-8EB4-41BC-BABB-9E3A7260B063}|Meet\\Meet.csproj|c:\\users\\msi\\source\\repos\\meet\\meet\\models\\friendship.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{187F9241-8EB4-41BC-BABB-9E3A7260B063}|Meet\\Meet.csproj|solutionrelative:meet\\models\\friendship.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{187F9241-8EB4-41BC-BABB-9E3A7260B063}|Meet\\Meet.csproj|c:\\users\\msi\\source\\repos\\meet\\meet\\models\\attachment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{187F9241-8EB4-41BC-BABB-9E3A7260B063}|Meet\\Meet.csproj|solutionrelative:meet\\models\\attachment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{187F9241-8EB4-41BC-BABB-9E3A7260B063}|Meet\\Meet.csproj|c:\\users\\msi\\source\\repos\\meet\\meet\\models\\message.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{187F9241-8EB4-41BC-BABB-9E3A7260B063}|Meet\\Meet.csproj|solutionrelative:meet\\models\\message.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{187F9241-8EB4-41BC-BABB-9E3A7260B063}|Meet\\Meet.csproj|c:\\users\\msi\\source\\repos\\meet\\meet\\models\\assignment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{187F9241-8EB4-41BC-BABB-9E3A7260B063}|Meet\\Meet.csproj|solutionrelative:meet\\models\\assignment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{187F9241-8EB4-41BC-BABB-9E3A7260B063}|Meet\\Meet.csproj|c:\\users\\msi\\source\\repos\\meet\\meet\\models\\enrollment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{187F9241-8EB4-41BC-BABB-9E3A7260B063}|Meet\\Meet.csproj|solutionrelative:meet\\models\\enrollment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{187F9241-8EB4-41BC-BABB-9E3A7260B063}|Meet\\Meet.csproj|c:\\users\\msi\\source\\repos\\meet\\meet\\models\\class.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{187F9241-8EB4-41BC-BABB-9E3A7260B063}|Meet\\Meet.csproj|solutionrelative:meet\\models\\class.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ClassApiController.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\source\\repos\\Meet\\Meet\\Controllers\\ClassApiController.cs",
+              "RelativeDocumentMoniker": "Meet\\Controllers\\ClassApiController.cs",
+              "ToolTip": "C:\\Users\\MSI\\source\\repos\\Meet\\Meet\\Controllers\\ClassApiController.cs*",
+              "RelativeToolTip": "Meet\\Controllers\\ClassApiController.cs*",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAiwBcAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T02:51:55.135Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserSimpleDto.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\source\\repos\\Meet\\Meet\\DTOs\\UserSimpleDto.cs",
+              "RelativeDocumentMoniker": "Meet\\DTOs\\UserSimpleDto.cs",
+              "ToolTip": "C:\\Users\\MSI\\source\\repos\\Meet\\Meet\\DTOs\\UserSimpleDto.cs*",
+              "RelativeToolTip": "Meet\\DTOs\\UserSimpleDto.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T02:51:21.849Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\MSI\\source\\repos\\Meet\\Meet\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "Meet\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\MSI\\source\\repos\\Meet\\Meet\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "Meet\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-10-14T02:40:28.732Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "styles.css",
+              "DocumentMoniker": "C:\\Users\\MSI\\source\\repos\\Meet\\Meet\\wwwroot\\css\\styles.css",
+              "RelativeDocumentMoniker": "Meet\\wwwroot\\css\\styles.css",
+              "ToolTip": "C:\\Users\\MSI\\source\\repos\\Meet\\Meet\\wwwroot\\css\\styles.css",
+              "RelativeToolTip": "Meet\\wwwroot\\css\\styles.css",
+              "ViewState": "AgIAALgAAAAAAAAAAAAAAMwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-10-14T02:37:49.277Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.html",
+              "DocumentMoniker": "C:\\Users\\MSI\\source\\repos\\Meet\\Meet\\wwwroot\\Index.html",
+              "RelativeDocumentMoniker": "Meet\\wwwroot\\Index.html",
+              "ToolTip": "C:\\Users\\MSI\\source\\repos\\Meet\\Meet\\wwwroot\\Index.html",
+              "RelativeToolTip": "Meet\\wwwroot\\Index.html",
+              "ViewState": "AgIAAIYAAAAAAAAAAAAAAJkAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-10-14T02:35:38.728Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "register.html",
+              "DocumentMoniker": "C:\\Users\\MSI\\source\\repos\\Meet\\Meet\\wwwroot\\register.html",
+              "RelativeDocumentMoniker": "Meet\\wwwroot\\register.html",
+              "ToolTip": "C:\\Users\\MSI\\source\\repos\\Meet\\Meet\\wwwroot\\register.html",
+              "RelativeToolTip": "Meet\\wwwroot\\register.html",
+              "ViewState": "AgIAAJ4AAAAAAAAAAAAAAKkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-10-14T02:34:41.409Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "login.html",
+              "DocumentMoniker": "C:\\Users\\MSI\\source\\repos\\Meet\\Meet\\wwwroot\\login.html",
+              "RelativeDocumentMoniker": "Meet\\wwwroot\\login.html",
+              "ToolTip": "C:\\Users\\MSI\\source\\repos\\Meet\\Meet\\wwwroot\\login.html",
+              "RelativeToolTip": "Meet\\wwwroot\\login.html",
+              "ViewState": "AgIAAF0BAAAAAAAAAAAAAG8BAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-10-14T02:26:17.082Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Meet",
+              "DocumentMoniker": "C:\\Users\\MSI\\source\\repos\\Meet\\Meet\\Meet.csproj",
+              "RelativeDocumentMoniker": "Meet\\Meet.csproj",
+              "ToolTip": "C:\\Users\\MSI\\source\\repos\\Meet\\Meet\\Meet.csproj",
+              "RelativeToolTip": "Meet\\Meet.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-14T01:47:47.357Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "TokenService.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\source\\repos\\Meet\\Meet\\Services\\TokenService.cs",
+              "RelativeDocumentMoniker": "Meet\\Services\\TokenService.cs",
+              "ToolTip": "C:\\Users\\MSI\\source\\repos\\Meet\\Meet\\Services\\TokenService.cs",
+              "RelativeToolTip": "Meet\\Services\\TokenService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T01:28:04.215Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ITokenService.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\source\\repos\\Meet\\Meet\\Services\\ITokenService.cs",
+              "RelativeDocumentMoniker": "Meet\\Services\\ITokenService.cs",
+              "ToolTip": "C:\\Users\\MSI\\source\\repos\\Meet\\Meet\\Services\\ITokenService.cs",
+              "RelativeToolTip": "Meet\\Services\\ITokenService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T01:27:34.379Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AuthApiController.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\source\\repos\\Meet\\Meet\\Controllers\\AuthApiController.cs",
+              "RelativeDocumentMoniker": "Meet\\Controllers\\AuthApiController.cs",
+              "ToolTip": "C:\\Users\\MSI\\source\\repos\\Meet\\Meet\\Controllers\\AuthApiController.cs",
+              "RelativeToolTip": "Meet\\Controllers\\AuthApiController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T01:23:46.4Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AuthResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\source\\repos\\Meet\\Meet\\DTOs\\AuthResponseDto.cs",
+              "RelativeDocumentMoniker": "Meet\\DTOs\\AuthResponseDto.cs",
+              "ToolTip": "C:\\Users\\MSI\\source\\repos\\Meet\\Meet\\DTOs\\AuthResponseDto.cs",
+              "RelativeToolTip": "Meet\\DTOs\\AuthResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T01:22:54.382Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\source\\repos\\Meet\\Meet\\DTOs\\LoginDto.cs",
+              "RelativeDocumentMoniker": "Meet\\DTOs\\LoginDto.cs",
+              "ToolTip": "C:\\Users\\MSI\\source\\repos\\Meet\\Meet\\DTOs\\LoginDto.cs",
+              "RelativeToolTip": "Meet\\DTOs\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T01:22:39.224Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "RegisterDto.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\source\\repos\\Meet\\Meet\\DTOs\\RegisterDto.cs",
+              "RelativeDocumentMoniker": "Meet\\DTOs\\RegisterDto.cs",
+              "ToolTip": "C:\\Users\\MSI\\source\\repos\\Meet\\Meet\\DTOs\\RegisterDto.cs",
+              "RelativeToolTip": "Meet\\DTOs\\RegisterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T01:22:20.278Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ClassDetailDto.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\source\\repos\\Meet\\Meet\\DTOs\\ClassDetailDto.cs",
+              "RelativeDocumentMoniker": "Meet\\DTOs\\ClassDetailDto.cs",
+              "ToolTip": "C:\\Users\\MSI\\source\\repos\\Meet\\Meet\\DTOs\\ClassDetailDto.cs",
+              "RelativeToolTip": "Meet\\DTOs\\ClassDetailDto.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAA1wBEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T01:20:27.889Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ClassCreateDto.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\source\\repos\\Meet\\Meet\\DTOs\\ClassCreateDto.cs",
+              "RelativeDocumentMoniker": "Meet\\DTOs\\ClassCreateDto.cs",
+              "ToolTip": "C:\\Users\\MSI\\source\\repos\\Meet\\Meet\\DTOs\\ClassCreateDto.cs",
+              "RelativeToolTip": "Meet\\DTOs\\ClassCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T01:20:09.821Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserPublicDto.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\source\\repos\\Meet\\Meet\\DTOs\\UserPublicDto.cs",
+              "RelativeDocumentMoniker": "Meet\\DTOs\\UserPublicDto.cs",
+              "ToolTip": "C:\\Users\\MSI\\source\\repos\\Meet\\Meet\\DTOs\\UserPublicDto.cs",
+              "RelativeToolTip": "Meet\\DTOs\\UserPublicDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T01:19:50.182Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "UserLoginDto.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\source\\repos\\Meet\\Meet\\DTOs\\UserLoginDto.cs",
+              "RelativeDocumentMoniker": "Meet\\DTOs\\UserLoginDto.cs",
+              "ToolTip": "C:\\Users\\MSI\\source\\repos\\Meet\\Meet\\DTOs\\UserLoginDto.cs",
+              "RelativeToolTip": "Meet\\DTOs\\UserLoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T01:19:26.029Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\source\\repos\\Meet\\Meet\\Program.cs",
+              "RelativeDocumentMoniker": "Meet\\Program.cs",
+              "ToolTip": "C:\\Users\\MSI\\source\\repos\\Meet\\Meet\\Program.cs",
+              "RelativeToolTip": "Meet\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T01:05:47.607Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "MeetDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\source\\repos\\Meet\\Meet\\Data\\MeetDbContext.cs",
+              "RelativeDocumentMoniker": "Meet\\Data\\MeetDbContext.cs",
+              "ToolTip": "C:\\Users\\MSI\\source\\repos\\Meet\\Meet\\Data\\MeetDbContext.cs",
+              "RelativeToolTip": "Meet\\Data\\MeetDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T01:12:05.534Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Friendship.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\source\\repos\\Meet\\Meet\\Models\\Friendship.cs",
+              "RelativeDocumentMoniker": "Meet\\Models\\Friendship.cs",
+              "ToolTip": "C:\\Users\\MSI\\source\\repos\\Meet\\Meet\\Models\\Friendship.cs",
+              "RelativeToolTip": "Meet\\Models\\Friendship.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T01:10:40.652Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "VideoCall.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\source\\repos\\Meet\\Meet\\Models\\VideoCall.cs",
+              "RelativeDocumentMoniker": "Meet\\Models\\VideoCall.cs",
+              "ToolTip": "C:\\Users\\MSI\\source\\repos\\Meet\\Meet\\Models\\VideoCall.cs",
+              "RelativeToolTip": "Meet\\Models\\VideoCall.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T01:10:19.017Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Attachment.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\source\\repos\\Meet\\Meet\\Models\\Attachment.cs",
+              "RelativeDocumentMoniker": "Meet\\Models\\Attachment.cs",
+              "ToolTip": "C:\\Users\\MSI\\source\\repos\\Meet\\Meet\\Models\\Attachment.cs",
+              "RelativeToolTip": "Meet\\Models\\Attachment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T01:10:04.512Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Message.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\source\\repos\\Meet\\Meet\\Models\\Message.cs",
+              "RelativeDocumentMoniker": "Meet\\Models\\Message.cs",
+              "ToolTip": "C:\\Users\\MSI\\source\\repos\\Meet\\Meet\\Models\\Message.cs",
+              "RelativeToolTip": "Meet\\Models\\Message.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T01:09:36.214Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Assignment.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\source\\repos\\Meet\\Meet\\Models\\Assignment.cs",
+              "RelativeDocumentMoniker": "Meet\\Models\\Assignment.cs",
+              "ToolTip": "C:\\Users\\MSI\\source\\repos\\Meet\\Meet\\Models\\Assignment.cs",
+              "RelativeToolTip": "Meet\\Models\\Assignment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T01:08:50.633Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Enrollment.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\source\\repos\\Meet\\Meet\\Models\\Enrollment.cs",
+              "RelativeDocumentMoniker": "Meet\\Models\\Enrollment.cs",
+              "ToolTip": "C:\\Users\\MSI\\source\\repos\\Meet\\Meet\\Models\\Enrollment.cs",
+              "RelativeToolTip": "Meet\\Models\\Enrollment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T01:08:31.187Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Class.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\source\\repos\\Meet\\Meet\\Models\\Class.cs",
+              "RelativeDocumentMoniker": "Meet\\Models\\Class.cs",
+              "ToolTip": "C:\\Users\\MSI\\source\\repos\\Meet\\Meet\\Models\\Class.cs",
+              "RelativeToolTip": "Meet\\Models\\Class.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T01:08:13.477Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\source\\repos\\Meet\\Meet\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Meet\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\MSI\\source\\repos\\Meet\\Meet\\Models\\User.cs",
+              "RelativeToolTip": "Meet\\Models\\User.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAA6wBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T01:07:50.751Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\MSI\\source\\repos\\Meet\\Meet\\appsettings.json",
+              "RelativeDocumentMoniker": "Meet\\appsettings.json",
+              "ToolTip": "C:\\Users\\MSI\\source\\repos\\Meet\\Meet\\appsettings.json",
+              "RelativeToolTip": "Meet\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-14T01:02:44.732Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
